@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acer Retail AI | Premium Insights</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="background-aurora"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    
+    <div class="container">
+        <header class="glass-header">
+            <div class="header-content">
+                <h1>Acer Retail <span>AI Recommendations</span></h1>
+                <p>Enterprise-Grade Predictive Popularity Engine</p>
+            </div>
+            <div class="kpi-row">
+                <div class="kpi-card">
+                    <h3 id="kpi-tx">--</h3>
+                    <p>Verified Transactions</p>
+                </div>
+                <div class="kpi-card">
+                    <h3 id="kpi-items">--</h3>
+                    <p>Unique Products</p>
+                </div>
+                <div class="kpi-card">
+                    <h3 id="kpi-countries">--</h3>
+                    <p>Global Regions Modelled</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="dashboard-grid">
+            <aside class="glass-panel sidebar">
+                <h2>Query Engine <span class="pulse"></span></h2>
+                <div class="filter-group">
+                    <label for="country-select">Select Global Region</label>
+                    <select id="country-select">
+                        <option value="All">Global (All Regions)</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="month-select">Select Timeframe</label>
+                    <select id="month-select">
+                        <option value="0">All Months</option>
+                        <option value="1">January</option>
+                        <option value="2">February</option>
+                        <option value="3">March</option>
+                        <option value="4">April</option>
+                        <option value="5">May</option>
+                        <option value="6">June</option>
+                        <option value="7">July</option>
+                        <option value="8">August</option>
+                        <option value="9">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                    </select>
+                </div>
+                <button id="search-btn" class="glass-button">Initialize Modelling</button>
+            </aside>
+
+            <section class="glass-panel results-section">
+                <h2>Top Recommended Products</h2>
+                <div id="loading" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Scanning Neural Weights...</p>
+                </div>
+                <div id="no-results" class="hidden">No products found for this criteria.</div>
+                
+                <div class="chart-container hidden" id="chart-wrapper">
+                    <canvas id="recommendationChart"></canvas>
+                </div>
+
+                <div class="product-cards" id="product-container">
+                    <!-- Cards injected via JS -->
+                </div>
+            </section>
+            
+            <section class="glass-panel heatmap-section">
+                <h2>Cross-Matrix Sales Heatmap</h2>
+                <p>Visualization of global purchases across top tier countries.</p>
+                <div class="heatmap-img-wrapper">
+                    <img src="/static/Heatmap_Sales.png" alt="Sales Heatmap" onerror="this.src=''" id="heatmap-img">
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Engineered with precision for Acer Retail by <strong>Muhammed Rishad VP</strong></p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
